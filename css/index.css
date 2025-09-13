@@ -1,0 +1,398 @@
+* {
+    box-sizing: border-box;
+    margin: 0 0;
+}
+
+:root {
+    --main-color: #0078ff
+}
+
+
+ .a-1 {
+    background-color: var(--main-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    right: 20px;
+    bottom: 20px;
+    transition: all 1s;
+} 
+.a-1:hover{
+    opacity: .7;
+}
+
+
+.header-content {
+    background-image: linear-gradient(#0009, #0009), url(../imge/hero-bg.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.header-content .iner-3 h1 {
+    font-size: 72px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+}
+
+.iner-3 span::after {
+    content: "D";
+    animation: typing infinite 3s;
+    border-right: 5px solid white;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+@keyframes typing {
+    0% {
+content: "D";
+    }
+    5%{
+        content: "De";
+    }
+    5%{
+        content: "Dev";
+    }
+    10%{
+        content: "Deve";
+    }
+    15%{
+        content: "Devel"
+    }
+    20%{
+        content: "Develo";
+    }
+    25%{
+        content: "Develop";
+    }
+    30%{
+        content: "Develope";
+    }
+    35%{
+        content: "Developer";
+    }
+    40%{
+        content: "De";
+    }
+    45%{
+        content: "Des";
+    }
+    50%{
+        content: "Desi";
+    }
+    55%{
+        content: "Desin";
+    }
+    60%{
+        content: "Desine";
+    }
+    70%{
+        content: "Desiner";
+
+    }
+    75%{
+        content: "Desine";
+
+    }
+    80%{
+        content: "Desin";
+
+    }
+    85%{
+        content: "Desi";
+
+    }
+    90%{
+        content: "Des";
+
+    }
+    95%{
+            content: "De";
+    }
+100%{
+    content: "Dev";
+}
+
+}
+span {
+    font-weight: 600;
+    font-size: 17px;
+}
+.nav-item a{
+position: relative;
+}
+.nav-item a::after{
+    content: "";
+    position: absolute;
+    left: 8px;
+    bottom: 0;
+    background-color: white;
+    height: 2px;
+    width: 0;
+    transition: all .5s;
+}
+a:hover::after{
+    
+    width: 60%;
+}
+.content-about .iner {
+    position: relative;
+}
+
+.content-about .iner h2::after {
+    content: "";
+    bottom: -10px;
+    left: 0;
+    height: 3px;
+    width: 100px;
+    background-color: #0078ff;
+    position: absolute;
+
+}
+
+.content-about p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgb(78, 78, 78);
+}
+
+header {
+    position: relative;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    background-color: #0078ff;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -15px;
+    height: 5px;
+    width: 50px;
+}
+
+.service-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #0078ff;
+    transition: all .5s;
+}
+
+.service-icon i {
+    font-size: 35px;
+}
+
+.parent:hover .service-icon {
+    background-color: var(--main-color);
+    color: aliceblue;
+    box-shadow: 0 0 0 10px #cde1f8;
+}
+
+.imge-1 {
+    background-image: linear-gradient(#0b7bfcaa, #1e87ffc0), url(../imge/counters-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.icon-1 {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 10px solid rgba(255, 255, 255, 0.752);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+}
+
+.hed-content .hed {
+    font-size: 48px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.content-card span {
+    color: var(--main-color);
+}
+
+.card-1 .card-imge {
+    overflow: hidden;
+}
+
+.card-1 img {
+    transition: all 1s;
+
+}
+
+.card-1:hover img {
+    transform: scale(1.3);
+}
+
+.content-card {
+    position: relative;
+}
+
+.content-card i {
+    position: absolute;
+    right: 5%;
+    bottom: 35%;
+    font-size: 32px;
+    color: var(--main-color);
+}
+
+.cursor {
+    background-image: linear-gradient(#0b7bfcaa, #1e87ffc0), url(../imge/overlay-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.carousel-item p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+#carouselExampleAutoplaying .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.card-body a {
+    color: black;
+    transition: all 1s;
+}
+
+.card-body a:hover {
+    color: var(--main-color);
+}
+
+.c-imge {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+.d-flex a {
+    color: black;
+    transition: all 1s;
+}
+
+.d-flex a:hover {
+    color: var(--main-color);
+}
+
+.about {
+    background-image: linear-gradient(#0b7bfcaa, #1e87ffc0), url(../imge/overlay-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.about-content {
+    position: relative;
+}
+
+.about-content h2::after {
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: var(--main-color);
+    left: 0;
+    bottom: 0;
+    position: absolute;
+
+
+}
+
+.rounded-pill {
+    margin-left: 50%;
+    transform: translate(-50%);
+    margin-top: 20px;
+    background-color: var(--main-color);
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    font-size: 20px;
+
+}
+
+form input {
+    outline: none;
+    border: 1px solid #dee2e6;
+    transition: all 1s;
+}
+
+form input:focus {
+    border: 1px solid var(--main-color);
+    box-shadow: 0 0 0 4px #248aff9a;
+}
+
+form textarea:focus {
+    border: 1px solid var(--main-color);
+    box-shadow: 0 0 0 4px #248aff9a;
+}
+
+form textarea {
+    outline: none;
+    border: 1px solid #dee2e6;
+    transition: all 1s;
+}
+
+form button {
+    transition: all 1s;
+}
+
+form button:hover {
+    opacity: .7;
+    box-shadow: 0 0 0 4px #248aff9a;
+
+}
+
+.text-touch p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: rgb(78, 78, 78);
+    line-height: 30px;
+}
+
+.small-icon i {
+    color: var(--main-color);
+
+}
+
+.social-icon i {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid var(--main-color);
+    font-size: 20px;
+    transition: all 1s;
+    margin-right: 10px;
+
+}
+
+.social-icon i:hover {
+    background-color: var(--main-color);
+    color: aliceblue;
+    box-shadow: 0 0 0 5px #cde1f8;
+}
+
+footer {
+    background-color: #0062d3;
+}
